@@ -1,9 +1,48 @@
 <p align="center"><img src="promo/logo/lockup.png" alt="Потягусь" width="640"></p>
 
+<p align="center">
+  <a href="#goose-up-english">English</a> · <a href="#потягусь-українською">Українською</a> ·
+  <a href="https://potyagus.alinauvarova.com/en">Website</a> ·
+  <a href="https://github.com/uvallie/Potyagus/releases/latest">Download</a>
+</p>
+
+## Goose Up (English)
+
+**A goose that locks your screen until you stretch.** Free for macOS and Windows.
+
+Between breaks the goose lives in a corner of your desktop. After an hour at the screen, your
+screen turns into a meadow with a cheeky goose standing in it, here to remind you about your
+neck, back and legs. The timer only starts once you click “I'm up — let's go”, so you can't
+just sit it out. Then 30–60 seconds of exercise, and the goose does it with you.
+
+- **20 short exercises** for the neck, eyes, back, legs, shoulders and breathing.
+- **Counts your hour at the screen**: the countdown starts when you unlock the screen, a 5+ minute break resets it.
+- **Stays quiet** during calls (Zoom, Meet, Teams, Slack, FaceTime) and over full-screen games, movies and slides.
+- **Desktop goose (Mac)**: wanders around between breaks, gets restless before one, can be dragged anywhere.
+- **Focus mode (Mac)**: 25 or 50 minutes during which the goose closes the sites and hides the apps on your list.
+- **Private**: no account, no analytics, no cloud. History and settings stay on your computer.
+- **English on Mac** (follows the macOS language, or switch under “Мова / Language”). Windows is Ukrainian-only for now.
+
+**Download:** [Mac (DMG)](https://github.com/uvallie/Potyagus/releases/latest) ·
+[Windows (EXE)](https://github.com/uvallie/Potyagus/releases/latest) ·
+more on the [website](https://potyagus.alinauvarova.com/en).
+
+The open-source edition is frozen at 0.7.1 (MIT, see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md));
+newer signed builds are published in [Releases](https://github.com/uvallie/Potyagus/releases/latest).
+
+If the goose helps you, you can buy him a coffee:
+
+[![Support the goose on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/alinarunsagents)
+
+## Потягусь (українською)
+
+
 > **Відкрита версія заморожена на 0.7.1.** Код у цьому репозиторії більше не оновлюється.
 > Нові версії Потягуся, підписані для macOS і Windows, виходять закритими, а готові файли
 > й далі публікуються тут, у [Releases](https://github.com/uvallie/Potyagus/releases/latest).
 > Код 0.7.1 лишається під ліцензією MIT (див. [LICENSE](LICENSE) і [NOTICE.md](NOTICE.md)).
+
+Підтримати гуся: [![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/alinarunsagents)
 
 Щогодини екран заливає лужок, і на ньому стоїть **Потягусь** — нахабний гусь, приходить нагадати про шию, спину й ноги. Дедлайни почекають пів хвилини. 
 Він не просто стоїть поруч, він робить її разом з тобою.
